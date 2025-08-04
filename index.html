@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>for my man</title>
+	<link rel="stylesheet" href="style.css" />
+	<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body><div class="shooting-star"></div><div class="falling-star"></div>
+  <script>
+  function createPetal() {
+    const petal = document.createElement('div');
+    petal.classList.add('petal');
+    petal.style.left = Math.random() * 100 + 'vw';
+    petal.style.animationDuration = (3 + Math.random() * 5) + 's';
+    document.body.appendChild(petal);
+
+    setTimeout(() => {
+      petal.remove();
+    }, 8000);
+  }
+
+
+  setInterval(createPetal, 500);</script>
+
+<header>
+    <h1>DEAREST TIMUR,</h1>
+  </header>
+
+  <main>
+    <p>welcome to this little haven – made of light, love, and only for you 🐾</p>
+  </main>
+
+  <button id="playButton" style="
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f4c2d7;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #fff0f5;
+    cursor: pointer;
+    z-index: 9999;
+  ">🎵 Play Music</button>
+
+  <!-- 🎵 Музыка -->
+  <audio id="bg-music" loop style="display: none">
+    <source src="Son pascal - men seni suyemin.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- 🎬 Скрипт запуска -->
+  <script>
+    const button = document.getElementById("playButton");
+    const music = document.getElementById("bg-music");
+
+    button.addEventListener("click", () => {
+      music.play().then(() => {
+        button.style.display = "none";
+      }).catch((err) => {
+        alert("Не удалось воспроизвести музыку: " + err);
+      });
+    });
+  </script>
+
+ <section class="love-note">
+  <h2>Timur,</h2>
+  <p>
+    мы знакомы всего с 27го июля, неделю...<br>
+    И если бы мне раньше сказали, что за это время человек может стать настолько важным — я бы не поверила.<br><br>
+
+    Но вот ты.<br><br>
+
+    С тобой спокойно. Тепло. Уютно. Как будто мир немного притих — чтобы не мешать нам быть на одной волне.<br><br>
+
+    Думаю, как ты выглядишь, когда улыбаешься по-настоящему. Что скажешь, когда мы увидимся.<br><br>
+
+    И мне хочется, чтобы ты знал.<br><br>
+
+    Я не планировала ничего. Но ты стал тем, с кем мне хочется быть честной. Настоящей. Не играть, не угадывать — просто быть.<br><br>
+
+    И если ты спросишь, что я чувствую…<br>
+    Я отвечу:<br>
+    <strong>я влюбилась.</strong><br><br>
+
+    И я жду.<br><br>
+
+    Не только встречи. А того момента, когда смогу сказать тебе это вслух.<br><br>
+
+    <em>Твоя зефирка💖</em>
+
+  </p>
+</section>
+
+<section class="promises">
+  <p> Обещаю быть тихим местом, где можно отдохнуть душой.</p>
+  <p> Обещаю не забывать, почему я тебя выбрала.</p>
+  <p> Обещаю быть рядом не только в светлое, но и в самое тёмное.</p>
+</section>
+
+  
+  <script src="sccript.js"></script>
+</body>
+</html>
